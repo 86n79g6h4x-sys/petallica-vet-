@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petallica Vet Clinic | الرعاية الأفضل في العبور</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --main: #2c3e50; --accent: #27ae60; --bg: #f4f7f6; }
+        * { box-sizing: border-box; transition: 0.3s; }
+        body { font-family: 'Cairo', sans-serif; margin: 0; background: #fff; overflow-x: hidden; text-align: right; }
+        
+        /* Navbar */
+        nav { background: white; padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 26px; font-weight: 900; color: var(--main); }
+        .logo span { color: var(--accent); }
+
+        /* Hero */
+        .hero { 
+            height: 70vh; 
+            background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), 
+                        url('https://images.unsplash.com/photo-1581888227599-779811939961?q=80&w=1974&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 20px;
+        }
+        .hero h1 { font-size: 3.5rem; margin: 0; }
+        .btn-main { background: var(--accent); color: white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; margin-top: 25px; display: inline-block; }
+
+        /* Reviews Section - الشغل العالي هنا */
+        .section { padding: 60px 8%; text-align: center; }
+        .reviews-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 40px; }
+        .rev-card { background: var(--bg); padding: 30px; border-radius: 20px; text-align: right; position: relative; border-right: 6px solid var(--accent); }
+        .rev-card i { color: #f1c40f; margin-bottom: 10px; }
+        .rev-card p { font-style: italic; color: #555; font-size: 0.95rem; }
+        .rev-author { font-weight: bold; color: var(--main); display: block; margin-top: 15px; }
+
+        /* Info Section */
+        .info-box { background: var(--main); color: white; padding: 40px; border-radius: 20px; margin: 40px 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: center; }
+        .info-box a { color: var(--accent); text-decoration: none; font-weight: bold; }
+
+        .wa-btn { position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; width: 65px; height: 65px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 35px; text-decoration: none; z-index: 1000; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+
+        @media (max-width: 768px) { .info-box { grid-template-columns: 1fr; text-align: center; } .hero h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Petallica<span>Vet</span> 🐾</div>
+        <div style="color: var(--accent); font-weight: bold;">⭐ 4.7 (288 Reviews)</div>
+    </nav>
+
+    <section class="hero">
+        <h1>Petallica Vet Clinic</h1>
+        <p>العيادة الأفضل في مدينة العبور بخبرة تزيد عن عامين من التميز</p>
+        <a href="https://wa.me/201094511082" class="btn-main">احجز موعدك الآن</a>
+    </section>
+
+    <section class="section">
+        <h2>ماذا يقول أصحاب الأليفة عنّا؟</h2>
+        <div class="reviews-container">
+            <div class="rev-card">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <p>"We are dealing with the clinic for almost two years now, they are very professional, and all the services quality is excellent."</p>
+                <span class="rev-author">- Nada Atef Hussein</span>
+            </div>
+            <div class="rev-card">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <p>"The staff was incredibly professional, caring, and attentive to every detail. Modern and well-equipped clinic."</p>
+                <span class="rev-author">- Shaimaa Farouk</span>
+            </div>
+            <div class="rev-card">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <p>"The best vet clinic I've dealt with in many years in Cairo. They carry out the most complex operations."</p>
+                <span class="rev-author">- Marina Abdelhafiz</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="info-box">
+        <div>
+            <h3>📍 موقعنا في العبور</h3>
+            <p>مدخل ٢, Obour, Al-Qalyubia Governorate 6361138</p>
+            <a href="http://maps.google.com/?q=Petallica+Vet+Clinic" target="_blank">فتح الموقع على الخريطة ←</a>
+        </div>
+        <div>
+            <h3>📞 تواصل مباشر</h3>
+            <p>01094511082</p>
+            <p>مفتوح الآن حتى 12 منتصف الليل</p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/201094511082" class="wa-btn"><i class="fab fa-whatsapp"></i></a>
+
+    <footer style="text-align: center; padding: 30px; color: #888; border-top: 1px solid #eee;">
+        © 2026 Petallica Vet Clinic - جميع الحقوق محفوظة
+    </footer>
+
+</body>
+</html>
